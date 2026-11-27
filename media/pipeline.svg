@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 400" width="1240" height="400" font-family="-apple-system, 'Segoe UI', 'DM Sans', Helvetica, Arial, sans-serif">
+  <rect width="1240" height="400" fill="#F5F3EE"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#6B6B6B"/></marker>
+  </defs>
+  <text x="24" y="34" font-family="ui-monospace, 'JetBrains Mono', Consolas, monospace" font-size="13" letter-spacing="2" fill="#6B6B6B">SEARCHABLE CASE LAW · FROM RULINGS TO CITED ANSWERS</text>
+  <g font-size="15">
+    <g transform="translate(24,64)">
+      <rect width="150" height="150" fill="#FFFFFF" stroke="#1A1A1A"/>
+      <text x="14" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6B6B6B">01</text>
+      <text x="14" y="56" font-weight="600" fill="#1A1A1A">Rulings</text>
+      <text x="14" y="82" font-size="13" fill="#4A4A4A">public versions from</text>
+      <text x="14" y="100" font-size="13" fill="#4A4A4A">ten federal district</text>
+      <text x="14" y="118" font-size="13" fill="#4A4A4A">courts, as PDF</text>
+    </g>
+    <g transform="translate(198,64)">
+      <rect width="150" height="150" fill="#FFFFFF" stroke="#1A1A1A"/>
+      <text x="14" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6B6B6B">02</text>
+      <text x="14" y="56" font-weight="600" fill="#1A1A1A">Text</text>
+      <text x="14" y="82" font-size="13" fill="#4A4A4A">extraction that keeps</text>
+      <text x="14" y="100" font-size="13" fill="#4A4A4A">footnotes apart by</text>
+      <text x="14" y="118" font-size="13" fill="#4A4A4A">font size</text>
+    </g>
+    <g transform="translate(372,64)">
+      <rect width="150" height="150" fill="#FFFFFF" stroke="#1A1A1A"/>
+      <text x="14" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6B6B6B">03</text>
+      <text x="14" y="56" font-weight="600" fill="#1A1A1A">Sections</text>
+      <text x="14" y="82" font-size="13" fill="#4A4A4A">background, admissi-</text>
+      <text x="14" y="100" font-size="13" fill="#4A4A4A">bility, merits and</text>
+      <text x="14" y="118" font-size="13" fill="#4A4A4A">outcome, per ruling</text>
+    </g>
+    <g transform="translate(546,64)">
+      <rect width="150" height="150" fill="#FFFFFF" stroke="#5B45B0" stroke-width="2"/>
+      <text x="14" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#5B45B0">04 · neural</text>
+      <text x="14" y="56" font-weight="600" fill="#1A1A1A">Index</text>
+      <text x="14" y="82" font-size="13" fill="#4A4A4A">364,521 passages:</text>
+      <text x="14" y="100" font-size="13" fill="#4A4A4A">BM25 keywords +</text>
+      <text x="14" y="118" font-size="13" fill="#4A4A4A">bge-m3 embeddings</text>
+    </g>
+    <g transform="translate(720,64)">
+      <rect width="150" height="150" fill="#FFFFFF" stroke="#1A1A1A"/>
+      <text x="14" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6B6B6B">05</text>
+      <text x="14" y="56" font-weight="600" fill="#1A1A1A">Retrieval</text>
+      <text x="14" y="82" font-size="13" fill="#4A4A4A">hybrid ranking,</text>
+      <text x="14" y="100" font-size="13" fill="#4A4A4A">filtered by section</text>
+      <text x="14" y="118" font-size="13" fill="#4A4A4A">of the ruling</text>
+    </g>
+    <g transform="translate(894,64)">
+      <rect width="150" height="150" fill="#FFFFFF" stroke="#5B45B0" stroke-width="2"/>
+      <text x="14" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#5B45B0">06 · neural</text>
+      <text x="14" y="56" font-weight="600" fill="#1A1A1A">Answer</text>
+      <text x="14" y="82" font-size="13" fill="#4A4A4A">local LLM reads the</text>
+      <text x="14" y="100" font-size="13" fill="#4A4A4A">passages and cites</text>
+      <text x="14" y="118" font-size="13" fill="#4A4A4A">each claim</text>
+    </g>
+    <g transform="translate(1068,64)">
+      <rect width="150" height="150" fill="#FFFFFF" stroke="#1A1A1A"/>
+      <text x="14" y="30" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6B6B6B">07</text>
+      <text x="14" y="56" font-weight="600" fill="#1A1A1A">Citation check</text>
+      <text x="14" y="82" font-size="13" fill="#4A4A4A">every quote matched</text>
+      <text x="14" y="100" font-size="13" fill="#4A4A4A">against the ruling,</text>
+      <text x="14" y="118" font-size="13" fill="#4A4A4A">word for word</text>
+    </g>
+  </g>
+  <g stroke="#6B6B6B" stroke-width="1.5" fill="none">
+    <line x1="176" y1="139" x2="194" y2="139" marker-end="url(#a)"/>
+    <line x1="350" y1="139" x2="368" y2="139" marker-end="url(#a)"/>
+    <line x1="524" y1="139" x2="542" y2="139" marker-end="url(#a)"/>
+    <line x1="698" y1="139" x2="716" y2="139" marker-end="url(#a)"/>
+    <line x1="872" y1="139" x2="890" y2="139" marker-end="url(#a)"/>
+    <line x1="1046" y1="139" x2="1064" y2="139" marker-end="url(#a)"/>
+    <path d="M447 216 V262 H262 V282" marker-end="url(#a)"/>
+    <path d="M447 216 V262 H632 V282" marker-end="url(#a)"/>
+  </g>
+  <g font-size="15">
+    <g transform="translate(112,286)">
+      <rect width="300" height="86" fill="#FFFFFF" stroke="#5B45B0" stroke-width="2"/>
+      <text x="14" y="26" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#5B45B0">neural</text>
+      <text x="14" y="50" font-weight="600" fill="#1A1A1A">Argument cards</text>
+      <text x="14" y="72" font-size="13" fill="#4A4A4A">claims, arguments and outcome per ruling</text>
+    </g>
+    <g transform="translate(482,286)">
+      <rect width="300" height="86" fill="#FFFFFF" stroke="#1A1A1A"/>
+      <text x="14" y="26" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#6B6B6B">rules</text>
+      <text x="14" y="50" font-weight="600" fill="#1A1A1A">Consistency checks</text>
+      <text x="14" y="72" font-size="13" fill="#4A4A4A">reasoning vs operative part of each ruling</text>
+    </g>
+  </g>
+  <text x="1218" y="392" text-anchor="end" font-size="12" fill="#6B6B6B">everything runs on one desktop GPU · no document leaves the machine</text>
+</svg>
